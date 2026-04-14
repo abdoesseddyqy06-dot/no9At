@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; direction: rtl; }
+.container { background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.15); text-align: center; width: 320px; }
+h2 { color: #1a73e8; margin-bottom: 10px; }
+p { color: #666; font-size: 0.9rem; margin-bottom: 20px; }
+input, select { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; font-size: 1rem; }
+button { background: #1a73e8; color: white; border: none; padding: 12px; border-radius: 8px; cursor: pointer; width: 100%; font-size: 1rem; font-weight: bold; }
+button:hover { background: #1557b0; }
+.result-area { margin-top: 25px; min-height: 50px; }
+.error { color: #d93025; background: #fce8e6; padding: 10px; border-radius: 5px; }
+.success { color: #188038; background: #e6f4ea; padding: 15px; border-radius: 8px; border: 1px solid #ceead6; }
+.grade { font-size: 2rem; display: block; margin-top: 10px; color: #188038; }
