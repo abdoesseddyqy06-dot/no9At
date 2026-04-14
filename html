@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة النقط - أمينة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>بوابة نتائج التلاميذ</h2>
+        <p>أدخل المعلومات المطلوبة للاطلاع على نقطتك</p>
+        
+        <div class="search-box">
+            <input type="password" id="studentPass" placeholder="أدخل كلمة السر الخاصة بك">
+            
+            <select id="examType">
+                <option value="devoir1">الفرض الأول</option>
+                <option value="devoir2">الفرض الثاني</option>
+                <option value="devoir3">الفرض الثالث</option>
+            </select>
+
+            <button onclick="searchNote()">بحث عن النقطة</button>
+        </div>
+
+        <div id="result" class="result-area"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
